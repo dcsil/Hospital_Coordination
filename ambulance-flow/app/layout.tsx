@@ -1,9 +1,26 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const SITE_URL = "https://kinetic-ambulance-flow.vercel.app";
+const TITLE = "Kinetic · Ambulance Flow";
+const DESCRIPTION = "Simulated emergency response, ambulance movement, historical/live offload prediction and matched policy evaluation.";
+
 export const metadata: Metadata = {
-  title: "Kinetic · Ambulance Flow",
-  description: "Simulated emergency response, ambulance movement, historical/live offload prediction and matched policy evaluation.",
+  metadataBase: new URL(SITE_URL),
+  title: TITLE,
+  description: DESCRIPTION,
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: SITE_URL,
+    siteName: "Kinetic",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+  },
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
