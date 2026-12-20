@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 const SITE_URL = "https://kinetic-ambulance-flow.vercel.app";
-const TITLE = "Kinetic · Ambulance Flow";
+const TITLE = "Waypoint";
 const DESCRIPTION = "Simulated emergency response, ambulance movement, historical/live offload prediction and matched policy evaluation.";
 
 export const metadata: Metadata = {
